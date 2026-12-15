@@ -1,0 +1,108 @@
+{
+  "name": "Roshni Ranjan",
+  "title": "M.Tech CSE Student · Backend & ML Engineer",
+  "location": "Patiala, Punjab, India",
+  "email": "rroshni0401@gmail.com",
+  "phone": "8699338330",
+  "links": {
+    "github": "https://github.com/",
+    "leetcode": "https://leetcode.com/",
+    "linkedin": "https://linkedin.com/"
+  },
+  "summary": "M.Tech student in Computer Science and Engineering at Thapar Institute of Engineering and Technology, where I also completed my B.E. in Computer Science and Engineering. I focus on backend engineering and applied machine learning, with experience in full-stack backend development for a banking application at Xebia and ML surrogate modeling for aerodynamic simulation at C-DAC Pune.",
+  "education": [
+    {
+      "institution": "Thapar Institute of Engineering and Technology, Patiala, India",
+      "degree": "Master of Technology (M.Tech) in Computer Science and Engineering",
+      "date": "2025 - Present",
+      "detail": "Currently pursuing"
+    },
+    {
+      "institution": "Thapar Institute of Engineering and Technology, Patiala, India",
+      "degree": "Bachelor of Engineering (B.E.) in Computer Science and Engineering",
+      "date": "Graduated June 2025",
+      "detail": "CGPA: 7.50"
+    }
+  ],
+  "experience": [
+    {
+      "company": "Centre for Development of Advanced Computing (C-DAC), Pune",
+      "role": "ML Intern",
+      "date": "Jan 2025 - July 2025",
+      "bullets": [
+        "Developed ML/DL surrogate models for drag force and velocity field prediction using OpenFOAM CFD simulation data, reducing prediction time by 90-95% compared to traditional solvers.",
+        "Built and benchmarked Random Forest and XGBoost regressors, reaching predicted accuracies of 99.81% and 99.87% respectively, identifying XGBoost as the optimal model for high-accuracy aerodynamic prediction.",
+        "Conducted a systematic model comparison across SVR, MLP, and CNN architectures, establishing tree-based ensemble methods as superior for structured CFD tabular data.",
+        "Preprocessed and validated OpenFOAM simulation datasets using Python libraries and verified physical accuracy of predictions against full simulations in ParaView."
+      ]
+    },
+    {
+      "company": "Xebia",
+      "role": "Full Stack Development Intern",
+      "date": "May 2024 - July 2024",
+      "bullets": [
+        "Contributed to a team project developing an online banking application, focused on backend development.",
+        "Developed backend components following the MVC architecture for a scalable structure.",
+        "Designed and implemented models and schemas with validations to ensure data integrity.",
+        "Conducted API testing using Postman to verify functionality and enhance reliability.",
+        "Integrated backend services with the frontend for seamless user interactions.",
+        "Implemented backend functionality supporting document verification and customer detail updates, improving application efficiency and security."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Home Service Provider",
+      "stack": "HTML, CSS, JavaScript, Bootstrap, Node.js, Express.js, MongoDB",
+      "description": "A web application acting as an intermediary between customers and home service providers (plumbing, carpentry, and similar repair needs). Supports two user types: service providers and service seekers."
+    },
+    {
+      "name": "Context Switching (Operating Systems)",
+      "stack": "C, Ubuntu, Data Structures",
+      "description": "Explores the details of context switching in modern operating systems - its significance, implementation, and optimization strategies - incorporating queues and stacks to implement the process."
+    }
+  ],
+  "skills": {
+    "languages": [
+      "C",
+      "C++",
+      "Java",
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Python"
+    ],
+    "frameworks": [
+      "Node.js",
+      "React.js",
+      "Express.js",
+      "Google Colab",
+      "Postman"
+    ],
+    "databases": [
+      "MySQL",
+      "MongoDB",
+      "Mongoose"
+    ],
+    "tools": [
+      "VS Code",
+      "Oracle Live SQL",
+      "AutoCAD"
+    ],
+    "coreSubjects": [
+      "UI/UX",
+      "Data Structures & Algorithms",
+      "DBMS",
+      "Operating Systems",
+      "OOP",
+      "Computer Networking"
+    ]
+  },
+  "certifications": [
+    "Paper \"Decoding Humor: A Research Study on Multilingual Text Sarcasm Detection\" accepted in Springer LNNS, ComSIA 2025 proceedings, ranked in the top 20% of submissions",
+    "AWS Academy Cloud Developing Badge, Amazon Web Services",
+    "Web Development Bootcamp 2023, Udemy",
+    "Thapar Summer School on Machine Learning and Deep Learning, Thapar University, 2022",
+    "National Player in Swimming, 2018"
+  ]
+}
