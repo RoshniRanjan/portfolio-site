@@ -1,4 +1,4 @@
-import "dotenv/config";
+import dotenv from "dotenv";
 import express from "express";
 import cors from "cors";
 import { GoogleGenAI } from "@google/genai";
@@ -7,6 +7,8 @@ import { fileURLToPath } from "node:url";
 import path from "node:path";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
+// Load backend/.env no matter which folder the server is started from.
+dotenv.config({ path: path.join(__dirname, ".env"), quiet: true });
 const resume = JSON.parse(
   readFileSync(path.join(__dirname, "data", "resume.json"), "utf-8")
 );
