@@ -19,7 +19,11 @@ app.use(express.json({ limit: "100kb" }));
 
 const PORT = process.env.PORT || 5174;
 const MODEL = process.env.GEMINI_MODEL || "gemini-3.5-flash-lite";
-const ai = new GoogleGenAI({ apiKey: process.env.GOOGLE_API_KEY });
+// Accept either name and ignore stray spaces/quotes pasted with the key.
+const API_KEY = (process.env.GOOGLE_API_KEY || process.env.GEMINI_API_KEY || "")
+  .trim()
+  .replace(/^["']|["']$/g, "");
+const ai = new GoogleGenAI({ apiKey: API_KEY });
 
 // Build a system prompt that pins the assistant to resume/interview-relevant
 // content only, using the resume data as its sole source of truth.
@@ -40,10 +44,10 @@ ${JSON.stringify(resume, null, 2)}`;
 
 app.post("/api/chat", async (req, res) => {
   try {
-    if (!process.env.GOOGLE_API_KEY) {
+    if (!API_KEY) {
       return res.status(500).json({
         error:
-          "Server is missing GOOGLE_API_KEY. Add it to backend/.env (see README).",
+          "Server is missing GOOGLE_API_KEY. Locally: add it to backend/.env. On Render: add it under Environment, then redeploy.",
       });
     }
 
@@ -86,7 +90,7 @@ app.post("/api/chat", async (req, res) => {
     const isKeyProblem =
       status === 401 || status === 403 || /api key/i.test(String(err?.message));
     if (isKeyProblem) {
-      message = "The assistant's API key is invalid. Check GOOGLE_API_KEY in backend/.env.";
+      message = "The assistant's API key is invalid. Check GOOGLE_API_KEY (backend/.env locally, or Environment on Render).";
     } else if (status === 404) {
       message = "The AI model isn't available. Set GEMINI_MODEL in backend/.env to a current model.";
     } else if (status === 429) {
@@ -104,6 +108,10 @@ const distDir = path.join(__dirname, "..", "frontend", "dist");
 if (existsSync(distDir)) {
   app.use(express.static(distDir));
   app.get("/{*splat}", (_req, res) => res.sendFile(path.join(distDir, "index.html")));
+}
+
+if (!API_KEY) {
+  console.warn("WARNING: GOOGLE_API_KEY is not set - the chatbot will not work until it is.");
 }
 
 app.listen(PORT, (err) => {
