@@ -11,7 +11,17 @@ export default function Experience({ experience }) {
               <h3 className="font-display text-xl font-medium text-ink">
                 {job.role}
               </h3>
-              <p className="mt-1 text-sm text-accent">{job.company}</p>
+              <p className="mt-1 text-sm text-accent">
+                {job.company}
+                {job.link && (
+                  <>
+                    {" · "}
+                    <a href={job.link} target="_blank" rel="noreferrer" className="underline underline-offset-2 hover:text-highlight">
+                      {job.linkLabel || "Link"} &#8599;
+                    </a>
+                  </>
+                )}
+              </p>
               <ul className="mt-4 space-y-2">
                 {job.bullets.map((b, i) => (
                   <li

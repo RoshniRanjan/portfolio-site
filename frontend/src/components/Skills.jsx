@@ -1,11 +1,13 @@
 import Section from "./Section.jsx";
 
 const GROUP_LABELS = {
-  languages: "Languages",
-  frameworks: "Frameworks & Tools",
+  languages: "Programming Languages",
+  frameworks: "Frameworks & Libraries",
   databases: "Databases",
-  tools: "Developer Tools",
-  coreSubjects: "Core Subjects",
+  operatingSystems: "Operating Systems",
+  tools: "Tools",
+  testing: "Testing",
+  coreConcepts: "Core Concepts",
 };
 
 export default function Skills({ skills }) {

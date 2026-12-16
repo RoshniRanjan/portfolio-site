@@ -6,8 +6,9 @@ import { useEffect, useRef, useState } from "react";
 const API_URL = (import.meta.env.VITE_API_URL || "").replace(/\/$/, "") + "/api/chat";
 
 const SUGGESTIONS = [
-  "What did she work on at C-DAC?",
   "What is she studying now?",
+  "What does she do at C-DAC?",
+  "Tell me about the NLAMS project.",
   "What's her tech stack?",
 ];
 
@@ -16,13 +17,30 @@ export default function Chatbot({ name }) {
   const [messages, setMessages] = useState([
     {
       role: "assistant",
-      content: `Hi, I'm ${name}'s interview copilot. Ask me about her experience, projects, or skills.`,
+      content: `Hi! I'm ${name}'s AI Interview Copilot. Ask me anything about her education, experience, projects, or skills - or tap a question below.`,
     },
   ]);
   const [input, setInput] = useState("");
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState(null);
+  const [teaser, setTeaser] = useState(false);
   const scrollRef = useRef(null);
+
+  // Other buttons on the page (hero, nav) open the chat via this event.
+  useEffect(() => {
+    const openChat = () => {
+      setOpen(true);
+      setTeaser(false);
+    };
+    window.addEventListener("open-copilot", openChat);
+    return () => window.removeEventListener("open-copilot", openChat);
+  }, []);
+
+  // Greet visitors with a short bubble so interviewers notice the copilot.
+  useEffect(() => {
+    const t = setTimeout(() => setTeaser(true), 2500);
+    return () => clearTimeout(t);
+  }, []);
 
   useEffect(() => {
     if (scrollRef.current) {
@@ -68,15 +86,20 @@ export default function Chatbot({ name }) {
   return (
     <div className="fixed bottom-5 right-5 z-50">
       {open && (
-        <div className="mb-3 flex h-[28rem] w-80 flex-col overflow-hidden rounded-md border border-line bg-surface shadow-xl sm:w-96">
-          <div className="flex items-center justify-between border-b border-line bg-accent px-4 py-3">
-            <p className="font-mono text-xs uppercase tracking-wide text-white">
-              Interview Copilot
-            </p>
+        <div className="mb-3 flex h-[min(36rem,calc(100vh-8rem))] w-[calc(100vw-2.5rem)] flex-col overflow-hidden rounded-xl border border-line bg-surface shadow-2xl sm:w-[26rem]">
+          <div className="flex items-center justify-between border-b border-line bg-accent px-5 py-4">
+            <div>
+              <p className="font-display text-lg font-medium text-white">
+                &#10022; AI Interview Copilot
+              </p>
+              <p className="text-xs text-white/75">
+                Answers questions about {name}'s resume
+              </p>
+            </div>
             <button
               onClick={() => setOpen(false)}
               aria-label="Close chat"
-              className="text-white/80 hover:text-white"
+              className="text-2xl leading-none text-white/80 hover:text-white"
             >
               &times;
             </button>
@@ -88,11 +111,11 @@ export default function Chatbot({ name }) {
                 key={i}
                 className={
                   m.role === "user"
-                    ? "ml-auto max-w-[85%] rounded-sm bg-accent px-3 py-2 text-sm text-white"
-                    : "mr-auto max-w-[85%] rounded-sm bg-accent-tint px-3 py-2 text-sm text-ink"
+                    ? "ml-auto max-w-[85%] whitespace-pre-line rounded-lg bg-accent px-3 py-2 text-sm text-white"
+                    : "mr-auto max-w-[85%] whitespace-pre-line rounded-lg bg-accent-tint px-3 py-2 text-sm text-ink"
                 }
               >
-                {m.content}
+                {m.role === "assistant" ? m.content.replace(/\*\*(.+?)\*\*/g, "$1") : m.content}
               </div>
             ))}
             {loading && (
@@ -145,13 +168,42 @@ export default function Chatbot({ name }) {
         </div>
       )}
 
-      <button
-        onClick={() => setOpen((v) => !v)}
-        className="flex h-12 w-12 items-center justify-center rounded-full bg-accent text-white shadow-lg transition-transform hover:scale-105"
-        aria-label={open ? "Close interview copilot" : "Open interview copilot"}
-      >
-        {open ? "\u2715" : "\u2318"}
-      </button>
+      {!open && teaser && (
+        <div className="mb-3 ml-auto max-w-[17rem] rounded-xl border border-line bg-surface p-4 text-sm text-ink shadow-xl">
+          <button
+            onClick={() => setTeaser(false)}
+            aria-label="Dismiss"
+            className="float-right ml-2 text-ink-muted hover:text-ink"
+          >
+            &times;
+          </button>
+          <p className="font-medium">Interviewing {name}?</p>
+          <p className="mt-1 text-ink-muted">
+            Ask my AI copilot anything about her resume - experience, projects, skills.
+          </p>
+        </div>
+      )}
+
+      <div className="flex justify-end">
+        <button
+          onClick={() => {
+            setOpen((v) => !v);
+            setTeaser(false);
+          }}
+          className={`flex items-center gap-2 rounded-full bg-accent px-5 py-4 text-base font-semibold text-white shadow-2xl ring-4 ring-highlight/40 transition-transform hover:scale-105 ${open ? "" : "copilot-glow"}`}
+          aria-label={open ? "Close interview copilot" : "Open interview copilot"}
+        >
+          {open ? (
+            <>&#10005; Close</>
+          ) : (
+            <>
+              <span className="text-xl" aria-hidden="true">&#128172;</span>
+              <span className="sm:hidden">Ask my AI Copilot</span>
+              <span className="hidden sm:inline">Ask my AI Interview Copilot</span>
+            </>
+          )}
+        </button>
+      </div>
     </div>
   );
 }

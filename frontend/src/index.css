@@ -54,3 +54,12 @@ body {
   outline: 2px solid var(--color-accent);
   outline-offset: 3px;
 }
+
+/* Gentle pulsing glow on the chatbot launcher so visitors notice it. */
+@keyframes copilot-glow {
+  0%, 100% { box-shadow: 0 10px 25px rgba(47, 72, 88, 0.35), 0 0 0 0 rgba(169, 137, 92, 0.55); }
+  50% { box-shadow: 0 10px 25px rgba(47, 72, 88, 0.35), 0 0 0 12px rgba(169, 137, 92, 0); }
+}
+.copilot-glow {
+  animation: copilot-glow 2.2s ease-in-out infinite;
+}

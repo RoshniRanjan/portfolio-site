@@ -2,25 +2,25 @@
   "name": "Roshni Ranjan",
   "title": "M.Tech CSE Student · Backend & ML Engineer",
   "location": "Patiala, Punjab, India",
-  "email": "rroshni0401@gmail.com",
-  "phone": "8699338330",
+  "email": "rranjan1_be21@thapar.edu",
+  "phone": "+91 8699338330",
   "links": {
-    "github": "https://github.com/",
-    "leetcode": "https://leetcode.com/",
-    "linkedin": "https://linkedin.com/"
+    "github": "https://github.com/RoshniRanjan",
+    "leetcode": "https://leetcode.com/u/roshni_0401/",
+    "linkedin": "https://www.linkedin.com/in/roshni-ranjan-278592232/"
   },
-  "summary": "M.Tech student in Computer Science and Engineering at Thapar Institute of Engineering and Technology, where I also completed my B.E. in Computer Science and Engineering. I focus on backend engineering and applied machine learning, with experience in full-stack backend development for a banking application at Xebia and ML surrogate modeling for aerodynamic simulation at C-DAC Pune.",
+  "summary": "M.Tech (Full Time) student in Computer Science and Engineering at Thapar Institute of Engineering and Technology, where I also completed my B.E. in CSE. I build backends with Node.js, Express and MongoDB, and apply machine learning to engineering problems - currently as an ML Intern at C-DAC Pune, predicting drag coefficients for CFD, and previously building the backend of an online banking application at Xebia.",
   "education": [
     {
       "institution": "Thapar Institute of Engineering and Technology, Patiala, India",
-      "degree": "Master of Technology (M.Tech) in Computer Science and Engineering",
-      "date": "2025 - Present",
+      "degree": "Master of Technology (M.Tech) in Computer Science and Engineering - Full Time",
+      "date": "2025 - 2028 (Pursuing)",
       "detail": "Currently pursuing"
     },
     {
       "institution": "Thapar Institute of Engineering and Technology, Patiala, India",
       "degree": "Bachelor of Engineering (B.E.) in Computer Science and Engineering",
-      "date": "Graduated June 2025",
+      "date": "June 2025",
       "detail": "CGPA: 7.50"
     }
   ],
@@ -28,81 +28,118 @@
     {
       "company": "Centre for Development of Advanced Computing (C-DAC), Pune",
       "role": "ML Intern",
-      "date": "Jan 2025 - July 2025",
+      "date": "Jan 2025 - Present",
+      "link": "https://drive.google.com/file/d/1ew9-QAnhI49uFR221COUmZ28owG1UFR8/view?usp=sharing",
+      "linkLabel": "View document",
       "bullets": [
-        "Developed ML/DL surrogate models for drag force and velocity field prediction using OpenFOAM CFD simulation data, reducing prediction time by 90-95% compared to traditional solvers.",
-        "Built and benchmarked Random Forest and XGBoost regressors, reaching predicted accuracies of 99.81% and 99.87% respectively, identifying XGBoost as the optimal model for high-accuracy aerodynamic prediction.",
-        "Conducted a systematic model comparison across SVR, MLP, and CNN architectures, establishing tree-based ensemble methods as superior for structured CFD tabular data.",
-        "Preprocessed and validated OpenFOAM simulation datasets using Python libraries and verified physical accuracy of predictions against full simulations in ParaView."
+        "Developed an ML-driven Computational Fluid Dynamics (CFD) solution in Python to predict drag coefficients.",
+        "Built and evaluated regression and ensemble models to reduce error in drag coefficient predictions.",
+        "Extracted experimental data with WebPlotDigitizer to prepare datasets for model training."
       ]
     },
     {
       "company": "Xebia",
       "role": "Full Stack Development Intern",
       "date": "May 2024 - July 2024",
+      "link": "https://banking-website-nine.vercel.app/",
+      "linkLabel": "Live site",
       "bullets": [
-        "Contributed to a team project developing an online banking application, focused on backend development.",
-        "Developed backend components following the MVC architecture for a scalable structure.",
-        "Designed and implemented models and schemas with validations to ensure data integrity.",
-        "Conducted API testing using Postman to verify functionality and enhance reliability.",
-        "Integrated backend services with the frontend for seamless user interactions.",
-        "Implemented backend functionality supporting document verification and customer detail updates, improving application efficiency and security."
+        "Built the backend of a team-developed online banking application using Node.js, Express.js and MongoDB.",
+        "Designed backend components on the MVC architecture, with schema validations to ensure data integrity.",
+        "Created and executed API test cases using Postman to verify functionality, identify issues and improve reliability.",
+        "Worked closely with frontend developers to integrate backend services, debug and fix integration issues.",
+        "Implemented document verification and customer detail update features, improving application efficiency and security."
       ]
     }
   ],
   "projects": [
     {
-      "name": "Home Service Provider",
-      "stack": "HTML, CSS, JavaScript, Bootstrap, Node.js, Express.js, MongoDB",
-      "description": "A web application acting as an intermediary between customers and home service providers (plumbing, carpentry, and similar repair needs). Supports two user types: service providers and service seekers."
+      "name": "NLAMS - National Land Acquisition & Management System",
+      "stack": "React.js, Node.js, Express.js, MongoDB",
+      "description": "A full-stack web app where all government departments acquiring land for a project (highway, railway, park) work on one shared record for every plot of land.",
+      "bullets": [
+        "Built a single shared data model so one change updates every department at once, removing duplicate records.",
+        "Developed and tested REST APIs with Postman, following the SDLC from requirements and design to testing."
+      ]
     },
     {
-      "name": "Context Switching (Operating Systems)",
-      "stack": "C, Ubuntu, Data Structures",
-      "description": "Explores the details of context switching in modern operating systems - its significance, implementation, and optimization strategies - incorporating queues and stacks to implement the process."
+      "name": "Context Switching in Operating Systems",
+      "stack": "C, Linux (Ubuntu), Data Structures",
+      "description": "Implemented and optimized context switching in C on Linux (Ubuntu) to study its role in modern operating systems.",
+      "bullets": [
+        "Used queues and stacks to manage processes; debugged and tested the implementation for correctness."
+      ],
+      "link": "https://github.com/RoshniRanjan/Context-Switching-OS",
+      "linkLabel": "GitHub"
     }
   ],
   "skills": {
     "languages": [
       "C",
       "C++",
-      "Java",
-      "HTML",
-      "CSS",
+      "Python",
       "JavaScript",
-      "Python"
+      "HTML",
+      "CSS"
     ],
     "frameworks": [
       "Node.js",
-      "React.js",
       "Express.js",
-      "Google Colab",
-      "Postman"
+      "React.js",
+      "Mongoose"
     ],
     "databases": [
       "MySQL",
-      "MongoDB",
-      "Mongoose"
+      "MongoDB"
+    ],
+    "operatingSystems": [
+      "Windows",
+      "Linux (Ubuntu)"
     ],
     "tools": [
       "VS Code",
+      "Git",
+      "GitHub",
+      "Postman",
+      "Google Colab",
       "Oracle Live SQL",
       "AutoCAD"
     ],
-    "coreSubjects": [
-      "UI/UX",
+    "testing": [
+      "Functional Testing",
+      "Test Case Design & Execution",
+      "API Testing",
+      "Debugging",
+      "Test Reports & Documentation"
+    ],
+    "coreConcepts": [
       "Data Structures & Algorithms",
-      "DBMS",
+      "OOPs",
       "Operating Systems",
-      "OOP",
-      "Computer Networking"
+      "DBMS",
+      "Software Engineering",
+      "SDLC",
+      "MVC Architecture",
+      "REST APIs",
+      "UI/UX"
     ]
   },
   "certifications": [
-    "Paper \"Decoding Humor: A Research Study on Multilingual Text Sarcasm Detection\" accepted in Springer LNNS, ComSIA 2025 proceedings, ranked in the top 20% of submissions",
-    "AWS Academy Cloud Developing Badge, Amazon Web Services",
-    "Web Development Bootcamp 2023, Udemy",
-    "Thapar Summer School on Machine Learning and Deep Learning, Thapar University, 2022",
-    "National Player in Swimming, 2018"
+    {
+      "text": "Research paper \"Decoding Humor: A Research Study on Multilingual Text Sarcasm Detection\" accepted in Springer LNNS as part of ComSIA 2025 proceedings, ranked among the top 20% of submissions",
+      "link": "https://drive.google.com/file/d/1QKq1jsgB91U_JADPSoRTr31VTnEZXh2p/view?usp=drive_link"
+    },
+    {
+      "text": "AWS Academy Cloud Developing Badge | Amazon Web Services"
+    },
+    {
+      "text": "Web Development Bootcamp 2023 | Udemy"
+    },
+    {
+      "text": "Thapar Summer School on Machine Learning and Deep Learning | Thapar University | 2022"
+    },
+    {
+      "text": "National Player in Swimming | 2018"
+    }
   ]
 }

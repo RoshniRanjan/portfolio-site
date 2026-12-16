@@ -21,6 +21,13 @@ export default function Hero({ resume }) {
             {summary}
           </p>
           <div className="mt-8 flex flex-wrap items-center gap-3">
+            <button
+              type="button"
+              onClick={() => window.dispatchEvent(new Event("open-copilot"))}
+              className="inline-flex items-center gap-2 rounded-sm bg-highlight px-5 py-2.5 text-sm font-semibold text-white shadow-md transition-transform hover:scale-[1.03]"
+            >
+              <span aria-hidden="true">&#10022;</span> Ask my AI Interview Copilot
+            </button>
             <a
               href="#contact"
               className="rounded-sm bg-accent px-5 py-2.5 text-sm font-medium text-white transition-opacity hover:opacity-90"
@@ -55,10 +62,10 @@ export default function Hero({ resume }) {
           <img
             src="/photo.jpg"
             alt={name}
-            width={176}
-            height={176}
+            width={288}
+            height={288}
             style={{ objectPosition: "45% 35%" }}
-            className="h-32 w-32 rounded-full border border-line object-cover shadow-sm md:h-44 md:w-44"
+            className="h-48 w-48 rounded-full border-4 border-surface object-cover shadow-xl ring-2 ring-accent/30 md:h-72 md:w-72"
           />
         </div>
       </div>

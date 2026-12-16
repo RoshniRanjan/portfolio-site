@@ -17,6 +17,7 @@ export default function Nav({ name }) {
         >
           {name}
         </a>
+        <div className="flex items-center gap-7">
         <ul className="hidden gap-7 text-sm text-ink-muted md:flex">
           {LINKS.map(([label, href]) => (
             <li key={href}>
@@ -26,6 +27,14 @@ export default function Nav({ name }) {
             </li>
           ))}
         </ul>
+          <button
+            type="button"
+            onClick={() => window.dispatchEvent(new Event("open-copilot"))}
+            className="rounded-full bg-highlight px-4 py-1.5 text-sm font-semibold text-white shadow-sm transition-transform hover:scale-105"
+          >
+            &#10022; Ask AI
+          </button>
+        </div>
       </nav>
     </header>
   );
