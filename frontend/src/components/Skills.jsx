@@ -6,7 +6,6 @@ const GROUP_LABELS = {
   databases: "Databases",
   operatingSystems: "Operating Systems",
   tools: "Tools",
-  testing: "Testing",
   coreConcepts: "Core Concepts",
 };
 
