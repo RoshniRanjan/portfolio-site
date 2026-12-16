@@ -60,6 +60,64 @@
       "bullets": [
         "Built a single shared data model so one change updates every department at once, removing duplicate records.",
         "Developed and tested REST APIs with Postman, following the SDLC from requirements and design to testing."
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/RoshniRanjan/NLAMS-National-Land-Acquisition-Management-System"
+        }
+      ]
+    },
+    {
+      "name": "Banking Suite (Xebia Internship)",
+      "stack": "Node.js, Express.js, MongoDB (Mongoose), bcrypt.js, Multer, Nodemailer, Twilio",
+      "description": "Backend of the team-built online banking application from the Xebia internship, organised into routes, controllers and models.",
+      "bullets": [
+        "User registration with bcrypt password hashing and Mongoose schema validation.",
+        "Document upload handling with Multer, plus email (Nodemailer) and SMS (Twilio) notifications."
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/RoshniRanjan/Banking-Suite"
+        },
+        {
+          "label": "Live site",
+          "url": "https://banking-website-nine.vercel.app/"
+        }
+      ]
+    },
+    {
+      "name": "Multilingual Sarcasm Detection",
+      "stack": "NLP, Research",
+      "description": "NLP research on identifying sarcastic statements whose literal meaning differs from the speaker's intention, focused on Punjabi, Bengali and Marathi Twitter text.",
+      "bullets": [
+        "Published as \"Decoding Humor: A Research Study on Multilingual Text Sarcasm Detection\" in Springer LNNS (ComSIA 2025), ranked in the top 20% of submissions."
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/RoshniRanjan/Multilingual-Sarcasm-Detection"
+        },
+        {
+          "label": "Paper",
+          "url": "https://drive.google.com/file/d/1QKq1jsgB91U_JADPSoRTr31VTnEZXh2p/view?usp=drive_link"
+        }
+      ]
+    },
+    {
+      "name": "Big Mart Sales Prediction",
+      "stack": "Python, Jupyter Notebook, Machine Learning",
+      "description": "A predictive model that forecasts product sales for Big Mart stores from historical sales data.",
+      "bullets": [
+        "Explored the data, handled missing values, outliers and categorical features, and engineered new features.",
+        "Trained and compared models such as linear regression, random forest and XGBoost."
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/RoshniRanjan/-Big-Mart-Sales-Prediction"
+        }
       ]
     },
     {
@@ -69,8 +127,54 @@
       "bullets": [
         "Used queues and stacks to manage processes; debugged and tested the implementation for correctness."
       ],
-      "link": "https://github.com/RoshniRanjan/Context-Switching-OS",
-      "linkLabel": "GitHub"
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/RoshniRanjan/Context-Switching-OS"
+        }
+      ]
+    },
+    {
+      "name": "Home Service Provider",
+      "stack": "Node.js, Express.js, Handlebars, MongoDB",
+      "description": "A web application connecting customers with home service providers (plumbing, carpentry and similar repairs), with separate flows for service providers and service seekers.",
+      "bullets": [
+        "Server-rendered Handlebars views with session-based login and OTP verification."
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/RoshniRanjan/Home_service_provider"
+        }
+      ]
+    },
+    {
+      "name": "Smart Fridge Manager",
+      "stack": "C++, OOP, STL",
+      "description": "A console application that manages refrigerator inventory using object-oriented design.",
+      "bullets": [
+        "Tracks products with quantities and expiry dates in an unordered_map, flags expired items, and keeps a history log of every action."
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/RoshniRanjan/fridge_app"
+        }
+      ]
+    },
+    {
+      "name": "AI Portfolio with Interview Copilot",
+      "stack": "React, Vite, Tailwind CSS, Three.js, Node.js, Express, Google Gemini",
+      "description": "This website: a resume-based portfolio with a 3D particle background and an AI chatbot that answers recruiters' questions using only resume data.",
+      "bullets": [
+        "Express backend calls the Gemini API with a resume-grounded system prompt; deployed on Render as a single service."
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/RoshniRanjan/portfolio-site"
+        }
+      ]
     }
   ],
   "skills": {

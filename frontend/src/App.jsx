@@ -17,7 +17,7 @@ export default function App() {
         <Hero resume={resume} />
         <Education education={resume.education} />
         <Experience experience={resume.experience} />
-        <Projects projects={resume.projects} />
+        <Projects projects={resume.projects} github={resume.links.github} />
         <Skills skills={resume.skills} />
         <Certifications certifications={resume.certifications} />
         <Contact resume={resume} />
